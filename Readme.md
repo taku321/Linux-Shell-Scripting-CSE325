@@ -21,72 +21,6 @@ This repository contains solutions, sample programs, and explanations for all th
 
 ---
 
-## ?? Repository Structure
-
-```
-Operating-System-Lab/
-?
-??? Experiment-01-Linux-Commands/
-?   ??? README.md
-?   ??? commands.md
-?   ??? examples/
-?
-??? Experiment-02-Shell-Programming/
-?   ??? multiplication_table.sh
-?   ??? calculator.sh
-?   ??? prime_numbers.sh
-?   ??? README.md
-?
-??? Experiment-03-File-System-Calls/
-?   ??? copy_first_half.c
-?   ??? copy_second_half.c
-?   ??? console_to_file.c
-?   ??? read_file.c
-?   ??? README.md
-?
-??? Experiment-04-Directory-System-Calls/
-?   ??? create_directory.c
-?   ??? copy_directory.c
-?   ??? README.md
-?
-??? Experiment-05-Process-Management/
-?   ??? fork_example.c
-?   ??? process_hierarchy.c
-?   ??? orphan_process.c
-?   ??? zombie_process.c
-?   ??? README.md
-?
-??? Experiment-06-Pthreads/
-?   ??? string_concatenation.c
-?   ??? string_length.c
-?   ??? statistics.c
-?   ??? merge_sort_threads.c
-?   ??? README.md
-?
-??? Experiment-07-Synchronization/
-?   ??? producer_consumer.c
-?   ??? reader_writer.c
-?   ??? mutex_example.c
-?   ??? semaphore_example.c
-?   ??? README.md
-?
-??? Experiment-08-IPC/
-?   ??? unnamed_pipe.c
-?   ??? named_pipe.c
-?   ??? shared_memory.c
-?   ??? message_queue.c
-?   ??? rpc_example.c
-?   ??? README.md
-?
-??? Examples/
-??? Notes/
-??? Screenshots/
-??? LICENSE
-??? README.md
-```
-
----
-
 ## ?? Technologies Used
 
 - C Programming
@@ -165,14 +99,11 @@ After completing these practicals, you will understand:
 - Shared Memory
 - Pipes and Message Queues
 
----
 
 ## ?? Requirements
 
 - Ubuntu/Linux
 - GCC Compiler
-- Make (optional)
-- POSIX Libraries
 
 Install GCC:
 
@@ -194,31 +125,16 @@ If you'd like to improve any solution or add additional examples:
 3. Commit your changes
 4. Open a Pull Request
 
----
 
-## ? Support
-
-If you found this repository helpful:
-
-- ? Star the repository
-- ?? Fork it
-- ?? Share it with classmates
-
----
-
-## ?? Disclaimer
+# ?? Disclaimer
 
 This repository is intended **only for educational and learning purposes**. Students are encouraged to understand the concepts and implement the programs themselves rather than directly copying the solutions.
 
----
 
-## ????? Author
+
+Author
 
 Takudzwa Vhurepi
 
-GitHub: https://github.com/yourusername
-
----
-
-Happy Coding! ??
-"# Linux-Shell-Scripting-CSE325" 
+Happy Coding ??
+# Linux-Shell-Scripting-CSE325 
